@@ -1,0 +1,112 @@
+:root {
+  --bg-main: #F4EFE6;
+  --text-main: #243E36;
+  --text-soft: rgba(36, 62, 54, 0.7);
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Page layout */
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 40px 100px;
+}
+
+/* Hero */
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 56px;
+  margin: 0 0 14px;
+}
+
+.subtitle {
+  font-size: 17px;
+  color: var(--text-soft);
+  line-height: 1.6;
+}
+
+/* Grid: 2 x 2 layout */
+.film-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  max-width: 900px;
+  margin: 70px auto 0;
+}
+
+/* Card base */
+.film-card {
+  padding: 34px 30px 38px;
+  border-radius: 18px;
+  line-height: 1.7;
+  text-decoration: none;
+  color: var(--text-main);
+  transition: transform 0.25s ease;
+}
+
+.film-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Card title */
+.film-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  margin: 0 0 16px;
+}
+
+/* Card text */
+.film-card p {
+  margin: 0;
+  font-size: 15px;
+  font-style: italic;
+  color: rgba(36, 62, 54, 0.85);
+}
+
+/* Color palette */
+.warm {
+  background-color: #ECE3D3;
+}
+
+.warm-soft {
+  background-color: #E6DCCB;
+}
+
+.dreamy {
+  background-color: #E3E8E6;
+}
+
+.dreamy-deep {
+  background-color: #D8E0E1;
+}
+
+.nature {
+  background-color: #E1E5DC;
+}
+
+.romance {
+  background-color: #E6D9DB;
+}
+
+/* Mobile: stack cards */
+@media (max-width: 768px) {
+  .film-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .hero h1 {
+    font-size: 44px;
+  }
+}
